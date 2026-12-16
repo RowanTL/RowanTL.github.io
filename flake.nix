@@ -14,7 +14,13 @@
         default = pkgs.mkShell {
           packages = [
             pkgs.hugo
+            pkgs.nodejs
+            pkgs.importNpmLock.linkNodeModulesHook
           ];
+          npmDeps = pkgs.importNpmLock.buildNodeModules {
+            npmRoot = ./docs;
+            inherit (pkgs) nodejs;
+          };
         };
       });
     };
