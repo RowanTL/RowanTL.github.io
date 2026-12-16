@@ -1,7 +1,7 @@
 ---
 title: "Resume"
 layout: resume
-aliases: ["/general-resume/"]
+aliases: ["/resume/"]
 ---
 
 This is a general resume not tailored towards a specific company.
