@@ -49,5 +49,46 @@
   {{ partial "head/js.html" . }}
 {{ end }}
 
+{{ if .IsHome }}
+<style>
+  html {
+    background: #0b0a2a url("{{ "images/background.jpg" | relURL }}") center / cover no-repeat fixed;
+  }
+  html body, html.dark body {
+    background: transparent;
+  }
+  /* Fit the header, content and footer into one window so there is nothing to scroll. */
+  body {
+    min-height: 100dvh;
+  }
+  body > div {
+    min-height: 0;
+  }
+  main {
+    display: flex;
+    flex-direction: column;
+  }
+  main > div {
+    flex: 1;
+    min-height: 0;
+  }
+  footer, footer * {
+    background: transparent !important;
+  }
+  /* The photo is dark, so use light text on the homepage in both color modes. */
+  main, footer {
+    --fg-strong: #f3f4f6;
+    --fg: #e5e7eb;
+    --fg-2: #e5e7eb;
+    --fg-muted: #cbd5e1;
+    --fg-faint: #94a3b8;
+    --accent: #93c5fd;
+    --accent-strong: #bfdbfe;
+    --accent-soft: rgba(59, 130, 246, 0.18);
+    color: var(--fg);
+  }
+</style>
+{{ end }}
+
 <!-- Busuanzi page/site view counter (load early to avoid delayed render) -->
 <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
