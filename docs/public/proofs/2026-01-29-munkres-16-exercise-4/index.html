@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en-us" dir="ltr" class="h-full">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Munkres Section 16 Exercise 6 Proof | Rowan&#39;s Website</title>
+<link rel="canonical" href="http://localhost:1313/proofs/2026-01-29-munkres-16-exercise-4/">
+<meta name="description" content="This is question 4 on page 92 in Chapter 16 of James R. Munkres’ Topology 2nd Edition textbook. Question A map f:X→Yf: X \rightarrow Yf:X→Y is said to be an …">
+
+<meta property="og:site_name" content="Rowan&#39;s Website">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Munkres Section 16 Exercise 6 Proof">
+<meta property="og:description" content="This is question 4 on page 92 in Chapter 16 of James R. Munkres’ Topology 2nd Edition textbook. Question A map f:X→Yf: X \rightarrow Yf:X→Y is said to be an …">
+<meta property="og:url" content="http://localhost:1313/proofs/2026-01-29-munkres-16-exercise-4/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://avatars.githubusercontent.com/u/38886888?v=4">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Munkres Section 16 Exercise 6 Proof">
+<meta name="twitter:description" content="This is question 4 on page 92 in Chapter 16 of James R. Munkres’ Topology 2nd Edition textbook. Question A map f:X→Yf: X \rightarrow Yf:X→Y is said to be an …">
+<meta name="twitter:image" content="https://avatars.githubusercontent.com/u/38886888?v=4">
+<meta property="article:published_time" content="2026-01-29T00:00:00Z">
+<meta property="article:modified_time" content="2026-01-29T00:00:00Z">
+
+<link rel="alternate" type="application/rss+xml" href="http://localhost:1313/index.xml" title="Rowan&#39;s Website">
+
+
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
+<script>
+  (function() {
+    try {
+      var t = localStorage.getItem('theme');
+      var dark = t ? (t === 'dark') : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      if (dark) document.documentElement.classList.add('dark');
+    } catch (_) {}
+  })();
+</script>
+<style>
+   
+  html.dark, html.dark body { background-color: #0b1220; }
+  html { color-scheme: light; }
+  html.dark { color-scheme: dark; }
+</style>
+
+
+<link rel="dns-prefetch" href="//busuanzi.ibruce.info">
+<link rel="preconnect" href="https://busuanzi.ibruce.info" crossorigin>
+
+
+<link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
+<link rel="shortcut icon" href="/favicon/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
+<link rel="manifest" href="/favicon/site.webmanifest" />
+
+
+
+
+
+<link rel="stylesheet" href="/katex/katex.min.css?v=0.16.9">
+
+
+
+  
+  
+    
+    
+      
+        <link rel="stylesheet" href="/css/main.css?v=1797455457">
+      
+    
+  
+
+
+
+<link rel="preload" href="/fonts/source-serif-4-400.woff2" as="font" type="font/woff2" crossorigin>
+
+  
+  
+<link rel="stylesheet" href="/css/fonts/noto-serif-sc.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="/css/fonts/noto-serif-sc.css"></noscript>
+
+
+  
+<script defer src="/js/main.js"></script>
+
+
+
+
+
+
+<script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+</head>
+<body class="flex flex-col bg-canvas font-bilingual">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <header class="fixed top-0 left-0 z-30 w-full bg-surface shadow-sm">
+    <div class="w-full max-w-4xl mx-auto px-6">
+      <div class="flex items-center justify-between py-3">
+  <div class="text-lg sm:text-xl font-bold flex-shrink-0 max-w-[40%] sm:max-w-md truncate">
+    <a href="/" class="no-underline transition-colors text-fg-strong hover:text-accent">
+      Rowan&#39;s Website
+    </a>
+  </div>
+  <div class="flex items-center gap-2">
+    
+  <nav id="site-nav" class="site-nav flex justify-end w-full whitespace-nowrap">
+    <ul class="list-none flex flex-row items-center space-x-2 sm:space-x-4 md:space-x-6 py-2">
+    <li class="text-fg-muted hover:text-fg-strong text-base sm:text-lg">
+      <a
+        class="px-2 py-1 sm:px-3 sm:py-2 rounded hover:bg-hover transition-colors" href="/">Home</a>
+    </li>
+    <li class="text-fg-muted hover:text-fg-strong text-base sm:text-lg">
+      <a
+        class="px-2 py-1 sm:px-3 sm:py-2 rounded hover:bg-hover transition-colors">About</a>
+    </li>
+    <li class="text-fg-muted hover:text-fg-strong text-base sm:text-lg">
+      <a
+        class="px-2 py-1 sm:px-3 sm:py-2 rounded hover:bg-hover transition-colors" href="/resume/">Resume</a>
+    </li>
+    <li class="text-fg-muted hover:text-fg-strong text-base sm:text-lg">
+      <a
+        class="px-2 py-1 sm:px-3 sm:py-2 rounded hover:bg-hover transition-colors" href="/posts/">Posts</a>
+    </li>
+    <li class="text-fg-muted hover:text-fg-strong text-base sm:text-lg">
+      <a
+        class="px-2 py-1 sm:px-3 sm:py-2 rounded hover:bg-hover transition-colors" aria-current="true" class="ancestor font-semibold" href="/proofs/">Proofs</a>
+    </li>
+    </ul>
+  </nav>
+
+    <button id="menu-toggle" type="button" class="menu-toggle sm:hidden inline-flex h-8 w-8 items-center justify-center rounded-md text-fg-2 hover:bg-hover transition-colors" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+      <svg class="menu-icon-open h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" /></svg>
+      <svg class="menu-icon-close h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+    </button>
+    <button id="theme-toggle" type="button" class="theme-toggle theme-toggle-btn ml-2 relative inline-flex h-7 w-7 items-center justify-center p-0 bg-transparent border-0 text-fg-2 focus:outline-none cursor-pointer" aria-label="Toggle dark mode" aria-pressed="false">
+      
+      <svg class="icon-sun h-full w-full" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M512 192c179.2 0 320 140.8 320 320s-140.8 320-320 320-320-140.8-320-320S332.8 192 512 192M512 128C300.8 128 128 300.8 128 512s172.8 384 384 384 384-172.8 384-384S723.2 128 512 128L512 128z" fill="currentColor"></path>
+        <path d="M544 416l236.8 0C774.4 403.2 768 384 761.6 371.2L544 371.2 544 416z" fill="currentColor"></path>
+        <path d="M544 608l0 44.8 217.6 0c6.4-12.8 12.8-32 19.2-44.8L544 608z" fill="currentColor"></path>
+        <path d="M544 723.2 544 768 640 768c25.6-12.8 44.8-25.6 64-44.8L544 723.2z" fill="currentColor"></path>
+        <path d="M800 492.8l-256 0 0 44.8 256 0c0-6.4 0-12.8 0-25.6S800 499.2 800 492.8z" fill="currentColor"></path>
+        <path d="M544 300.8 704 300.8c-19.2-19.2-38.4-32-64-44.8L544 256 544 300.8z" fill="currentColor"></path>
+      </svg>
+      
+      <svg class="icon-moon h-full w-full" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M512 832c-179.2 0-320-140.8-320-320s140.8-320 320-320 320 140.8 320 320S691.2 832 512 832M512 896c211.2 0 384-172.8 384-384s-172.8-384-384-384S128 300.8 128 512 300.8 896 512 896L512 896zM800 512c0-160-128-288-288-288l0 576C672 800 800 672 800 512zM480 608 243.2 608C249.6 620.8 256 640 262.4 652.8l217.6 0L480 608zM480 416 480 371.2 262.4 371.2C256 384 249.6 403.2 243.2 416L480 416zM480 300.8 480 256 384 256C358.4 268.8 339.2 281.6 320 300.8L480 300.8zM224 537.6l256 0L480 492.8l-256 0c0 6.4 0 12.8 0 19.2S224 524.8 224 537.6zM480 723.2 320 723.2c19.2 19.2 38.4 32 64 44.8l96 0L480 723.2z" fill="currentColor"></path>
+      </svg>
+    </button>
+  </div>
+</div>
+
+    </div>
+  </header>
+
+  <div class="flex-1 flex flex-col min-h-screen pt-24">
+    <main id="main-content" class="site-main flex-1 w-full max-w-4xl mx-auto px-8 sm:px-10 overflow-x-auto sm:overflow-visible">
+      
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  <div class="article-layout has-toc">
+  <div class="article-main min-w-0">
+  <article class="max-w-4xl mx-auto bg-surface rounded-lg shadow-md overflow-hidden">
+    <header class="border-b border-line-soft relative">
+      <div class="article-inner py-8">
+
+      
+      
+
+      <h1 class="text-3xl sm:text-4xl font-bold text-fg-strong mb-4 relative" data-pagefind-meta="title">Munkres Section 16 Exercise 6 Proof</h1>
+
+      
+      
+      
+      
+      
+      
+      
+      
+
+      <div class="flex flex-wrap items-center text-sm text-fg-faint gap-4 relative">
+        
+        
+        
+        <time datetime="2026-01-29T00:00:00&#43;00:00" class="flex items-center">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5 text-fg-dim" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+          </svg>
+          2026-01-29
+        </time>
+
+        <div
+          class="sm:ml-auto"
+          data-share-widget
+          data-share-url="http://localhost:1313/proofs/2026-01-29-munkres-16-exercise-4/"
+          data-share-title="Munkres Section 16 Exercise 6 Proof"
+          data-share-text="This is question 4 on page 92 in Chapter 16 of James R. Munkres’ Topology 2nd Edition textbook. Question A map f:X→Yf: X …"
+          data-share-label-default="Share"
+          data-share-label-success="Copied"
+          data-share-copy-summary-success="Share text copied."
+          data-share-copy-failed="Copy failed."
+        >
+          <button
+            type="button"
+            class="share-trigger inline-flex items-center gap-1.5 rounded-full px-2.5 py-1.5 text-sm transition-colors"
+            data-share-copy-summary
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8.59 13.51l6.83 3.98M15.41 6.51L8.59 10.49" />
+              <circle cx="18" cy="5" r="3" />
+              <circle cx="6" cy="12" r="3" />
+              <circle cx="18" cy="19" r="3" />
+            </svg>
+            <span data-share-label>Share</span>
+          </button>
+        </div>
+      </div>
+      </div>
+    </header>
+
+    
+
+
+    
+    
+    <details class="toc-inline article-inner pt-6 toc">
+      <summary class="toc-summary w-full flex items-center justify-between text-sm text-fg-2 bg-canvas hover:bg-hover border border-line rounded-md px-4 py-2 transition-colors cursor-pointer select-none">
+        <span>Table of Contents</span>
+        <svg class="toc-icon-open h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <path fill-rule="evenodd" d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z" clip-rule="evenodd" />
+        </svg>
+        <svg class="toc-icon-close h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <path fill-rule="evenodd" d="M5 9a1 1 0 000 2h10a1 1 0 100-2H5z" clip-rule="evenodd" />
+        </svg>
+      </summary>
+      <div id="toc-content" class="mt-3 border border-line-soft rounded-md bg-surface p-4 text-sm leading-relaxed">
+        <div class="toc-nav prose prose-sm max-w-none">
+          <nav id="TableOfContents">
+  <ul>
+    <li><a href="#question">Question</a></li>
+    <li><a href="#proof">Proof</a></li>
+    <li><a href="#extras">Extras</a></li>
+  </ul>
+</nav>
+        </div>
+      </div>
+    </details>
+    
+    <div class="article-inner article-prose py-7 prose prose-sm sm:prose lg:prose-lg max-w-none" data-pagefind-body>
+      <p>This is question 4 on page 92 in Chapter 16 of James R. Munkres&rsquo; <code>Topology 2nd Edition</code> textbook.</p>
+
+<h2 id="question">Question
+  <a class="heading-anchor" href="#question" aria-label="Copy link to this section">
+    <svg viewBox="0 0 1024 1024" width="18" height="18" fill="currentColor" aria-hidden="true">
+      <path d="M633.417143 429.007238a174.567619 174.567619 0 0 1 0 246.857143l-155.306667 155.306667a186.709333 186.709333 0 1 1-264.045714-264.045715l76.483048-76.507428 51.73638 51.736381-76.507428 76.507428a113.566476 113.566476 0 1 0 160.597333 160.597334l155.306667-155.306667a101.424762 101.424762 0 0 0 0-143.408762z m208.603428-225.816381a186.709333 186.709333 0 0 1 0 264.045714L765.561905 543.744l-51.736381-51.712 76.507428-76.507429a113.566476 113.566476 0 1 0-160.597333-160.597333l-155.306667 155.306667a101.424762 101.424762 0 0 0 0 143.408762l-51.736381 51.736381a174.567619 174.567619 0 0 1 0-246.857143l155.306667-155.306667a186.709333 186.709333 0 0 1 264.045714 0z"/>
+    </svg>
+  </a>
+</h2>
+<p>A map <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>:</mo><mi>X</mi><mo>→</mo><mi>Y</mi></mrow><annotation encoding="application/x-tex">f: X \rightarrow Y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">Y</span></span></span></span> is said to be an <strong>open map</strong> if for every open set <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi></mrow><annotation encoding="application/x-tex">U</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">U</span></span></span></span> of <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span></span></span>, the set
+<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false">(</mo><mi>U</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">f(U)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.109em;">U</span><span class="mclose">)</span></span></span></span> is open in Y. Show that $\pi_1 : X \times Y \rightarrow X$ and $\pi_2 : X \times Y \rightarrow Y$ are
+open maps.</p>
+<p><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span></span></span> and <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi></mrow><annotation encoding="application/x-tex">Y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">Y</span></span></span></span> are both topologies.</p>
+
+<h2 id="proof">Proof
+  <a class="heading-anchor" href="#proof" aria-label="Copy link to this section">
+    <svg viewBox="0 0 1024 1024" width="18" height="18" fill="currentColor" aria-hidden="true">
+      <path d="M633.417143 429.007238a174.567619 174.567619 0 0 1 0 246.857143l-155.306667 155.306667a186.709333 186.709333 0 1 1-264.045714-264.045715l76.483048-76.507428 51.73638 51.736381-76.507428 76.507428a113.566476 113.566476 0 1 0 160.597333 160.597334l155.306667-155.306667a101.424762 101.424762 0 0 0 0-143.408762z m208.603428-225.816381a186.709333 186.709333 0 0 1 0 264.045714L765.561905 543.744l-51.736381-51.712 76.507428-76.507429a113.566476 113.566476 0 1 0-160.597333-160.597333l-155.306667 155.306667a101.424762 101.424762 0 0 0 0 143.408762l-51.736381 51.736381a174.567619 174.567619 0 0 1 0-246.857143l155.306667-155.306667a186.709333 186.709333 0 0 1 264.045714 0z"/>
+    </svg>
+  </a>
+</h2>
+<p>For <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>π</mi><mn>1</mn></msub><mo>:</mo><mi>X</mi><mo>×</mo><mi>Y</mi><mo>→</mo><mi>X</mi></mrow><annotation encoding="application/x-tex">\pi_1 : X \times Y \rightarrow X</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">π</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">Y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span></span></span>:</p>
+<p>Let <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi></mrow><annotation encoding="application/x-tex">U</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">U</span></span></span></span> be an open set of <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span></span></span>. Because <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>π</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">\pi_1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">π</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> maps to the entirety of <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span></span></span>, discarding <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi></mrow><annotation encoding="application/x-tex">Y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">Y</span></span></span></span> in the process, it follows that <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi></mrow><annotation encoding="application/x-tex">U</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">U</span></span></span></span> must be
+in the resulting topological space <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span></span></span>.</p>
+<p>Similar logic holds for <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>π</mi><mn>2</mn></msub><mo>:</mo><mi>X</mi><mo>×</mo><mi>Y</mi><mo>→</mo><mi>Y</mi></mrow><annotation encoding="application/x-tex">\pi_2 : X \times Y \rightarrow Y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">π</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">Y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">Y</span></span></span></span>:</p>
+<p>Let <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi></mrow><annotation encoding="application/x-tex">V</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">V</span></span></span></span> be an open set of <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi></mrow><annotation encoding="application/x-tex">Y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">Y</span></span></span></span>. Because <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>π</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\pi_2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">π</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> maps to the entirety of <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi></mrow><annotation encoding="application/x-tex">Y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">Y</span></span></span></span>, discarding <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span></span></span> in the process, it follows that <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi></mrow><annotation encoding="application/x-tex">V</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">V</span></span></span></span> must be
+in the resulting topological space <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi></mrow><annotation encoding="application/x-tex">Y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">Y</span></span></span></span>.</p>
+<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable width="100%"><mtr><mtd width="50%"></mtd><mtd><mrow></mrow></mtd><mtd width="50%"></mtd><mtd><mstyle scriptlevel="0" displaystyle="false"><mi mathvariant="normal">■</mi></mstyle></mtd></mtr></mtable><annotation encoding="application/x-tex">\tag*{$\blacksquare$}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-tag"><span class="katex-strut" style="height:0.675em;"></span><span class="mord text"><span class="mord amsrm">■</span></span></span></span></span></span>
+<h2 id="extras">Extras
+  <a class="heading-anchor" href="#extras" aria-label="Copy link to this section">
+    <svg viewBox="0 0 1024 1024" width="18" height="18" fill="currentColor" aria-hidden="true">
+      <path d="M633.417143 429.007238a174.567619 174.567619 0 0 1 0 246.857143l-155.306667 155.306667a186.709333 186.709333 0 1 1-264.045714-264.045715l76.483048-76.507428 51.73638 51.736381-76.507428 76.507428a113.566476 113.566476 0 1 0 160.597333 160.597334l155.306667-155.306667a101.424762 101.424762 0 0 0 0-143.408762z m208.603428-225.816381a186.709333 186.709333 0 0 1 0 264.045714L765.561905 543.744l-51.736381-51.712 76.507428-76.507429a113.566476 113.566476 0 1 0-160.597333-160.597333l-155.306667 155.306667a101.424762 101.424762 0 0 0 0 143.408762l-51.736381 51.736381a174.567619 174.567619 0 0 1 0-246.857143l155.306667-155.306667a186.709333 186.709333 0 0 1 264.045714 0z"/>
+    </svg>
+  </a>
+</h2>
+<p>link to the mathjax LaTeX specification: <a href="https://treeofmath.github.io/tex-commands-in-mathjax/TeXSyntax.htm">https://treeofmath.github.io/tex-commands-in-mathjax/TeXSyntax.htm</a></p>
+
+    </div>
+
+    
+    
+    
+    
+    <div class="article-inner pb-2 text-sm text-fg-faint flex items-center">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5 text-fg-dim" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+      </svg>
+      Last updated on 2026-01-29
+    </div>
+    
+
+    <footer class="py-6 bg-canvas border-t border-line-soft">
+      <div class="article-inner">
+      
+
+
+      
+
+
+      
+      
+      
+      
+      <nav class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        
+        <a href="/proofs/2026-01-22-munkres-13-exercise-6/" class="group block p-4 bg-surface border border-line rounded-lg hover:border-accent-line hover:bg-accent-soft/30 transition-colors">
+          <div class="text-xs text-fg-faint mb-1 flex items-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5 text-fg-dim" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+            </svg>
+            Previous
+          </div>
+          <div class="text-sm font-medium text-fg-strong group-hover:text-accent-strong line-clamp-2">Munkres Section 13 Exercise 6 Proof</div>
+        </a>
+        
+
+        
+        <a href="/proofs/2026-02-04-munkres-theorem_17_3/" class="group block p-4 bg-surface border border-line rounded-lg hover:border-accent-line hover:bg-accent-soft/30 transition-colors sm:text-right sm:col-start-2">
+          <div class="text-xs text-fg-faint mb-1 flex items-center sm:justify-end">
+            <span class="sm:order-1 mr-0 sm:ml-1">Next</span>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1.5 text-fg-dim sm:order-2 sm:ml-1 sm:mr-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+          </div>
+          <div class="text-sm font-medium text-fg-strong group-hover:text-accent-strong line-clamp-2">Munkres Section 17 Theorem 17.3 Proof</div>
+        </a>
+        
+      </nav>
+      
+
+      
+      <div class="mt-6 flex justify-center">
+        <a href="/" class="inline-flex items-center text-fg-muted hover:text-accent transition-colors">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+          </svg>
+          Back to Home
+        </a>
+      </div>
+      </div>
+    </footer>
+  </article>
+
+  
+  <div class="max-w-4xl mx-auto mt-8 bg-surface rounded-lg shadow-md overflow-hidden theme-card" style="--tw-prose-body: #374151; --tw-prose-headings: #111827; --tw-prose-links: #2563eb; --tw-prose-links-hover: #1d4ed8; --tw-prose-code-bg: #f3f4f6; color: #374151;">
+    
+
+
+  </div>
+  </div>
+
+  
+  <aside class="toc-sidebar" aria-label="Table of Contents">
+    <div class="toc-sidebar-title text-xs font-semibold uppercase tracking-wide text-fg-faint mb-2">Table of Contents</div>
+    <div class="toc-nav text-sm">
+      <nav id="TableOfContents-side">
+  <ul>
+    <li><a href="#question">Question</a></li>
+    <li><a href="#proof">Proof</a></li>
+    <li><a href="#extras">Extras</a></li>
+  </ul>
+</nav>
+    </div>
+  </aside>
+  
+  </div>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Serif+SC:wght@500;600&family=Noto+Sans+SC:wght@400;500;700&family=Inter:wght@400;600;700&display=swap">
+<style>
+   
+  html[data-typo-latin], html[data-typo-cjk] { --font-bilingual: var(--typo-latin, "Source Serif 4"), var(--typo-cjk, "Noto Serif SC"), serif; }
+  html[data-typo-latin="stix"] { --typo-latin: "STIX Two Text"; }
+  html[data-typo-latin="notolatin"] { --typo-latin: "Noto Serif SC"; }
+  html[data-typo-latin="crimson"] { --typo-latin: "Crimson Pro"; }
+  html[data-typo-latin="sourceserif"] { --typo-latin: "Source Serif 4"; }
+  html[data-typo-latin="garamond"] { --typo-latin: "EB Garamond"; }
+  html[data-typo-latin="georgia"] { --typo-latin: Georgia; }
+  html[data-typo-latin="inter"] { --typo-latin: "Inter"; }
+  html[data-typo-latin="system"] { --typo-latin: -apple-system, BlinkMacSystemFont, "Segoe UI"; }
+  html[data-typo-cjk="noto"] { --typo-cjk: "Noto Serif SC"; }
+  html[data-typo-cjk="songti"] { --typo-cjk: "Songti SC", "SimSun"; }
+  html[data-typo-cjk="pingfang"] { --typo-cjk: "PingFang SC", "Microsoft YaHei"; }
+  html[data-typo-cjk="notosans"] { --typo-cjk: "Noto Sans SC", "PingFang SC"; }
+  html[data-typo-cjk="kai"] { --typo-cjk: "Kaiti SC", "KaiTi", "STKaiti"; }
+  html[data-typo-size="16"] .article-prose { font-size: 16px !important; }
+  html[data-typo-size="17"] .article-prose { font-size: 17px !important; }
+  html[data-typo-size="18"] .article-prose { font-size: 18px !important; }
+  html[data-typo-lh="1.6"] .article-prose, html[data-typo-lh="1.6"] .article-prose :is(p, li) { line-height: 1.6 !important; }
+  html[data-typo-lh="1.7"] .article-prose, html[data-typo-lh="1.7"] .article-prose :is(p, li) { line-height: 1.7 !important; }
+  html[data-typo-lh="1.8"] .article-prose, html[data-typo-lh="1.8"] .article-prose :is(p, li) { line-height: 1.8 !important; }
+  html[data-typo-lh="1.9"] .article-prose, html[data-typo-lh="1.9"] .article-prose :is(p, li) { line-height: 1.9 !important; }
+  html[data-typo-justify="off"] .prose.article-prose p { text-align: start !important; }
+  html[data-typo-indent="off"] .prose.article-prose p { text-indent: 0 !important; }
+  html[data-typo-gap="on"] .prose.article-prose p { margin-bottom: .9em !important; }
+  html[data-typo-numbered="off"] .article-prose :is(h1, h2, h3, h4)::before,
+  html[data-typo-numbered="off"] .toc-nav li > a::before { content: none !important; }
+  html[data-typo-numbered="on"] .article-prose.top-h1 > h1::before { content: counter(sec1) !important; }
+  html[data-typo-hw="600"] .prose :is(h1, h2, h3, h4, h5, h6), html[data-typo-hw="600"] article header h1 { font-weight: 600 !important; }
+  html[data-typo-hw="500"] .prose :is(h1, h2, h3, h4, h5, h6), html[data-typo-hw="500"] article header h1 { font-weight: 500 !important; }
+  html[data-typo-hsize="classic"] .prose h1 { font-size: 1.875em !important; padding-bottom: .3em; border-bottom: 1px solid var(--line); }
+  html[data-typo-hsize="classic"] .prose h2 { font-size: 1.5em !important; }
+  html[data-typo-hsize="classic"] .prose h3 { font-size: 1.25em !important; }
+  html[data-typo-hfont="hei"] .prose :is(h1, h2, h3, h4, h5, h6), html[data-typo-hfont="hei"] article header h1 { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif !important; }
+  html[data-typo-hfont="inter"] .prose :is(h1, h2, h3, h4, h5, h6), html[data-typo-hfont="inter"] article header h1 { font-family: "Inter", "Noto Sans SC", "PingFang SC", sans-serif !important; }
+  html[data-typo-code="menlo"] .prose code, html[data-typo-code="menlo"] .code-block-body code, html[data-typo-code="menlo"] .code-block-body pre { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace !important; }
+  html[data-typo-code="plex"] .prose code, html[data-typo-code="plex"] .code-block-body code, html[data-typo-code="plex"] .code-block-body pre { font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace !important; }
+
+   
+  #typo-panel { position: fixed; right: 16px; bottom: 16px; z-index: 9999; width: 320px; max-height: calc(100vh - 32px); overflow: auto; background: #fff; color: #111; border: 1px solid #cbd5e1; border-radius: 10px; box-shadow: 0 12px 34px rgba(0,0,0,.22); font: 13px/1.45 system-ui, -apple-system, "PingFang SC", sans-serif; }
+  #typo-panel.min { width: auto; }
+  #typo-panel.min .body { display: none; }
+  #typo-panel .head { display: flex; align-items: center; gap: .5rem; padding: .55rem .8rem; border-bottom: 1px solid #e5e7eb; font-weight: 600; cursor: pointer; }
+  #typo-panel .head span { flex: 1; }
+  #typo-panel .body { padding: .5rem .8rem .8rem; }
+  #typo-panel .row { display: grid; grid-template-columns: 5.5em 1fr; align-items: center; gap: .4rem; margin: .35rem 0; }
+  #typo-panel select, #typo-panel button { font: inherit; padding: .2rem .35rem; border: 1px solid #cbd5e1; border-radius: 5px; background: #fff; color: #111; }
+  #typo-panel .seg { display: flex; gap: .25rem; }
+  #typo-panel .seg button { flex: 1; cursor: pointer; }
+  #typo-panel .seg button.on { background: #1d4ed8; color: #fff; border-color: #1d4ed8; }
+  #typo-panel .actions { display: flex; gap: .4rem; margin-top: .6rem; }
+  #typo-panel .actions button { flex: 1; cursor: pointer; padding: .35rem; }
+  #typo-panel textarea { width: 100%; height: 3.6em; margin-top: .5rem; font: 11px/1.4 ui-monospace, Menlo, monospace; border: 1px solid #e5e7eb; border-radius: 5px; padding: .3rem; resize: none; }
+</style>
+<div id="typo-panel">
+  <div class="head" id="typo-head"><span>排版实验面板（仅本地预览）</span><b>−</b></div>
+  <div class="body">
+    <div class="row"><label>英文字体</label><select data-k="latin">
+      <option value="sourceserif">Source Serif 4（现在）</option><option value="notolatin">思源宋体自带的英文（中文页现在）</option><option value="stix">STIX Two Text</option><option value="crimson">Crimson Pro</option><option value="garamond">EB Garamond</option><option value="georgia">Georgia（系统）</option><option value="inter">Inter（无衬线）</option><option value="system">系统无衬线</option></select></div>
+    <div class="row"><label>中文字体</label><select data-k="cjk">
+      <option value="noto">思源宋体（现在）</option><option value="songti">系统宋体 Songti / SimSun</option><option value="pingfang">苹方 / 雅黑（无衬线）</option><option value="notosans">思源黑体</option><option value="kai">系统楷体</option></select></div>
+    <div class="row"><label>正文字号</label><div class="seg" data-k="size"><button data-v="16">16</button><button data-v="17">17</button><button data-v="18">18</button></div></div>
+    <div class="row"><label>行高</label><div class="seg" data-k="lh"><button data-v="1.6">1.6</button><button data-v="1.7">1.7</button><button data-v="1.8">1.8</button><button data-v="1.9">1.9</button></div></div>
+    <div class="row"><label>两端对齐</label><div class="seg" data-k="justify"><button data-v="on">开</button><button data-v="off">关</button></div></div>
+    <div class="row"><label>首行缩进</label><div class="seg" data-k="indent"><button data-v="on">开</button><button data-v="off">关</button></div></div>
+    <div class="row"><label>段间空行</label><div class="seg" data-k="gap"><button data-v="off">无</button><button data-v="on">有</button></div></div>
+    <div class="row"><label>标题编号</label><div class="seg" data-k="numbered"><button data-v="on">开</button><button data-v="off">关</button></div></div>
+    <div class="row"><label>标题字重</label><div class="seg" data-k="hw"><button data-v="700">700</button><button data-v="600">600</button><button data-v="500">500</button></div></div>
+    <div class="row"><label>标题大小</label><div class="seg" data-k="hsize"><button data-v="compact">紧凑</button><button data-v="classic">经典</button></div></div>
+    <div class="row"><label>标题字体</label><div class="seg" data-k="hfont"><button data-v="same">同正文</button><button data-v="hei">黑体</button><button data-v="inter">Inter</button></div></div>
+    <div class="row"><label>代码字体</label><div class="seg" data-k="code"><button data-v="jetbrains">JetBrains</button><button data-v="plex">Plex</button><button data-v="menlo">系统</button></div></div>
+    <div class="actions"><button id="typo-preset">资料推荐</button><button id="typo-copy">复制配置</button><button id="typo-reset">重置为当前线上</button></div>
+    <textarea id="typo-out" readonly></textarea>
+  </div>
+</div>
+<script>
+(() => {
+  const DEFAULTS = { latin: "sourceserif", cjk: "noto", size: "17", lh: "1.8", justify: "off", indent: "off", gap: "on", numbered: "off", hw: "700", hsize: "compact", hfont: "same", code: "jetbrains" };
+  const KEY = "typo-panel";
+  const html = document.documentElement, panel = document.getElementById("typo-panel"), out = document.getElementById("typo-out");
+  let state = { ...DEFAULTS };
+  try { Object.assign(state, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (_) {}
+  const apply = () => {
+    for (const [k, v] of Object.entries(state)) {
+      
+      if (v === DEFAULTS[k]) html.removeAttribute("data-typo-" + k); else html.setAttribute("data-typo-" + k, v);
+    }
+    panel.querySelectorAll("select[data-k]").forEach(s => s.value = state[s.dataset.k]);
+    panel.querySelectorAll(".seg[data-k]").forEach(seg => seg.querySelectorAll("button").forEach(b => b.classList.toggle("on", b.dataset.v === state[seg.dataset.k])));
+    const changed = Object.entries(state).filter(([k, v]) => v !== DEFAULTS[k]).map(([k, v]) => k + "=" + v);
+    out.value = changed.length ? "改动：" + changed.join("  ") : "与线上一致，没有改动";
+    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (_) {}
+  };
+  panel.addEventListener("change", (e) => { if (e.target.matches("select[data-k]")) { state[e.target.dataset.k] = e.target.value; apply(); } });
+  panel.addEventListener("click", (e) => {
+    const b = e.target.closest(".seg button"); if (b) { state[b.closest(".seg").dataset.k] = b.dataset.v; apply(); }
+  });
+  document.getElementById("typo-copy").addEventListener("click", () => { navigator.clipboard.writeText(out.value).catch(() => {}); out.select(); });
+  document.getElementById("typo-reset").addEventListener("click", () => { state = { ...DEFAULTS }; apply(); });
+  document.getElementById("typo-preset").addEventListener("click", () => { state = { ...DEFAULTS, latin: "sourceserif", size: "17", lh: "1.8", justify: "off", indent: "off", gap: "on", numbered: "off", hw: "700", hsize: "compact", hfont: "same", code: "jetbrains" }; apply(); });
+  document.getElementById("typo-head").addEventListener("click", () => panel.classList.toggle("min"));
+  apply();
+})();
+</script>
+
+
+    </main>
+  </div>
+
+  <footer class="w-full max-w-4xl mx-auto px-6 overflow-x-auto sm:overflow-visible">
+    <div class="py-8 border-t border-line bg-canvas shadow-inner mt-10">
+  <div class="container mx-auto px-4 max-w-4xl">
+    
+     
+     
+       
+         
+       
+     
+       
+         
+       
+    
+
+    
+    <div class="flex justify-center space-x-8">
+      
+      
+      <div class="transform transition duration-200 hover:scale-110">
+        <a
+          href="https://github.com/RowanTL"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-fg-muted hover:text-fg-strong"
+          aria-label="GitHub"
+        >
+          <svg
+            class="h-7 w-7"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path
+              fill-rule="evenodd"
+              d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+              clip-rule="evenodd"
+            />
+          </svg>
+        </a>
+      </div>
+      
+
+      
+      
+
+      
+      
+      <div class="transform transition duration-200 hover:scale-110">
+        <a
+          href="mailto:rowan.a.tl@protonmail.com"
+          rel="noopener noreferrer"
+          class="text-fg-muted hover:text-fg-strong"
+          aria-label="邮箱"
+        >
+          <svg
+            class="h-7 w-7"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path
+              d="M1.5 8.67v8.58a3 3 0 003 3h15a3 3 0 003-3V8.67l-8.928 5.493a3 3 0 01-3.144 0L1.5 8.67z"
+            />
+            <path
+              d="M22.5 6.908V6.75a3 3 0 00-3-3h-15a3 3 0 00-3 3v.158l9.714 5.978a1.5 1.5 0 001.572 0L22.5 6.908z"
+            />
+          </svg>
+        </a>
+      </div>
+      
+    </div>
+
+    <div class="text-center mt-6 text-sm text-fg-faint">
+      Powered by <a href="https://github.com/Daucloud/hugo-theme-void" class="text-fg-muted hover:text-fg-strong hover:underline">hugo-theme-void</a> <span id="busuanzi_container_site_pv" style="display: none;">| Total visits: <span id="busuanzi_value_site_pv" class="text-fg-muted"></span></span>
+    </div>
+  </div>
+</div>
+
+  </footer>
+</body>
+</html>

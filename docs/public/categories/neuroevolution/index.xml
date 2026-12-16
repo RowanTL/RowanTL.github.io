@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>NeuroEvolution | Rowan&#39;s Website</title>
+    <link>http://localhost:1313/categories/neuroevolution/</link>
+    <description>Recent content on Rowan&#39;s Website</description>
+    <generator>Hugo 0.170.1 -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 26 Jun 2025 16:41:00 -0500</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/neuroevolution/index.xml" rel="self" type="application/rss+xml" /><item>
+      <title>NN Weight Replacement</title>
+      <link>http://localhost:1313/posts/nn-weight-replacement/</link>
+      <pubDate>Thu, 26 Jun 2025 16:41:00 -0500</pubDate>
+      <guid>http://localhost:1313/posts/nn-weight-replacement/</guid>
+      <description>This is an idea I&amp;#39;ve had in my head for a long time. The traditional Neural Network contains weights that are adjusted via backpropagation. …</description>
+      <content:encoded>&#xA;&lt;h2 id=&#34;overview&#34;&gt;Overview&#xA;  &#xA;&lt;/h2&gt;&#xA;&lt;p&gt;This is an idea I&amp;rsquo;ve had in my head for a long time. The traditional Neural Network contains weights that are&#xA;adjusted via backpropagation. What if these weights were simply replaced with genetic programs?&lt;/p&gt;&#xA;&#xA;&lt;h1 id=&#34;neural-networks-portion&#34;&gt;Neural Networks Portion&#xA;  &#xA;&lt;/h1&gt;&#xA;&lt;p&gt;My knowlegde on neural networks is limited at the time of writing this, so I am reading through the &lt;a href=&#34;https://nnfs.io/&#34;&gt;nnfs&lt;/a&gt; book.&#xA;So far, I understand there is a weights vector for each layer within a neural network. Are these weights replacable with something else?&lt;/p&gt;&#xA;&#xA;&lt;h1 id=&#34;genetic-programming-portion&#34;&gt;Genetic Programming Portion&#xA;  &#xA;&lt;/h1&gt;&#xA;&lt;p&gt;I&amp;rsquo;ve spent two years experimenting on and off with various genetic programming libraries. Push and DEAP to name drop them.&lt;/p&gt;&#xA;&lt;p&gt;These equations (like any math equation) convert one number to another.&lt;/p&gt;&#xA;&#xA;&lt;h1 id=&#34;combination&#34;&gt;Combination&#xA;  &#xA;&lt;/h1&gt;&#xA;&lt;p&gt;Would it be feasible to replace the weights inside of a neural network with genetic programs directly?&#xA;A few questions arise in my mind: how to handle speed constraints, how would replacing back propagation work,&#xA;can connections be co-evolved, can nodes be added/subtracted over time, what ideas can be borrowed from the various existing&#xA;NeuroEvolution frameworks like NEAT or EXAMM?&lt;/p&gt;&#xA;&#xA;&lt;h1 id=&#34;conclusion&#34;&gt;Conclusion&#xA;  &#xA;&lt;/h1&gt;&#xA;&lt;p&gt;This would culminate well into a thesis I feel. Next step is to learn basic NNs and then start experimenting&#xA;with some of the frameworks already available.&lt;/p&gt;&#xA;</content:encoded>
+    </item>
+  </channel>
+</rss>

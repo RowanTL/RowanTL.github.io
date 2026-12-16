@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Categories | Rowan&#39;s Website</title>
+    <link>http://localhost:1313/categories/</link>
+    <description>Recent content on Rowan&#39;s Website</description>
+    <generator>Hugo 0.170.1 -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 18 Nov 2026 13:00:00 -0500</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/index.xml" rel="self" type="application/rss+xml" /><item>
+      <title>Manifolds</title>
+      <link>http://localhost:1313/categories/manifolds/</link>
+      <pubDate>Wed, 18 Nov 2026 13:00:00 -0500</pubDate>
+      <guid>http://localhost:1313/categories/manifolds/</guid>
+      <description></description>
+      <content:encoded></content:encoded>
+    </item><item>
+      <title>Topology</title>
+      <link>http://localhost:1313/categories/topology/</link>
+      <pubDate>Wed, 18 Nov 2026 13:00:00 -0500</pubDate>
+      <guid>http://localhost:1313/categories/topology/</guid>
+      <description></description>
+      <content:encoded></content:encoded>
+    </item><item>
+      <title>Neural_Networks</title>
+      <link>http://localhost:1313/categories/neural_networks/</link>
+      <pubDate>Tue, 10 Nov 2026 12:00:00 -0500</pubDate>
+      <guid>http://localhost:1313/categories/neural_networks/</guid>
+      <description></description>
+      <content:encoded></content:encoded>
+    </item><item>
+      <title>LADR</title>
+      <link>http://localhost:1313/categories/ladr/</link>
+      <pubDate>Sun, 01 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/categories/ladr/</guid>
+      <description></description>
+      <content:encoded></content:encoded>
+    </item><item>
+      <title>Math</title>
+      <link>http://localhost:1313/categories/math/</link>
+      <pubDate>Sun, 01 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/categories/math/</guid>
+      <description></description>
+      <content:encoded></content:encoded>
+    </item><item>
+      <title>Android</title>
+      <link>http://localhost:1313/categories/android/</link>
+      <pubDate>Sat, 17 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/categories/android/</guid>
+      <description></description>
+      <content:encoded></content:encoded>
+    </item><item>
+      <title>Lindenwood</title>
+      <link>http://localhost:1313/categories/lindenwood/</link>
+      <pubDate>Sat, 17 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/categories/lindenwood/</guid>
+      <description></description>
+      <content:encoded></content:encoded>
+    </item><item>
+      <title>Genetic_Programming</title>
+      <link>http://localhost:1313/categories/genetic_programming/</link>
+      <pubDate>Thu, 26 Jun 2025 16:41:00 -0500</pubDate>
+      <guid>http://localhost:1313/categories/genetic_programming/</guid>
+      <description></description>
+      <content:encoded></content:encoded>
+    </item><item>
+      <title>NeuroEvolution</title>
+      <link>http://localhost:1313/categories/neuroevolution/</link>
+      <pubDate>Thu, 26 Jun 2025 16:41:00 -0500</pubDate>
+      <guid>http://localhost:1313/categories/neuroevolution/</guid>
+      <description></description>
+      <content:encoded></content:encoded>
+    </item><item>
+      <title>Linux</title>
+      <link>http://localhost:1313/categories/linux/</link>
+      <pubDate>Sun, 15 Jun 2025 14:53:00 -0500</pubDate>
+      <guid>http://localhost:1313/categories/linux/</guid>
+      <description></description>
+      <content:encoded></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,3 @@
+[submodule "docs/themes/void"]
+	path = docs/themes/void
+	url = https://github.com/Daucloud/hugo-theme-void
