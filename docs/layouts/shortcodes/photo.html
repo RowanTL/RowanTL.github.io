@@ -1,0 +1,4 @@
+<figure class="duo-item{{ if .Get "wide" }} duo-wide{{ end }}">
+  <img src="{{ .Get "src" | relURL }}" alt="{{ .Get "alt" }}">
+  <figcaption>{{ .Inner | strings.TrimSpace | .Page.RenderString (dict "display" "block") }}</figcaption>
+</figure>

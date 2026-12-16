@@ -1,6 +1,6 @@
 baseURL = 'https://rowantl.github.io/'
 locale = 'en-us'
-title = "Rowan's Personal Website"
+title = "Rowan's Website"
 theme = "void"
 enableRobotsTXT = true
 
@@ -12,6 +12,39 @@ enableRobotsTXT = true
 
 [params]
   math = true
+  [params.social] # Void theme specific
+    github = "https://github.com/RowanTL"
+    email = "rowan.a.tl@protonmail.com"
+  [params.avatar]
+    url = "https://avatars.githubusercontent.com/u/38886888?v=4"
 
 [security.exec]
   allow = ['^(dart-)?sass$', '^go$', '^git$', '^node$', '^postcss$', '^tailwindcss$']
+
+# Also for void theme
+
+[[menus.main]]
+name = 'Home'
+identifier = 'nav_home'
+pageRef = '/'
+weight = 10
+
+[[menus.main]]
+name = "About"
+pageRef = "/about"
+weight = 20
+
+[[menus.main]]
+name = "Resume"
+pageRef = '/resume'
+weight = 30
+
+[[menus.main]]
+name = 'Posts'
+pageRef = '/posts'
+weight = 40
+
+[[menus.main]]
+name = "Proofs"
+pageRef = '/proofs'
+weight = 50

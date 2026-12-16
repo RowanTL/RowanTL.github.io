@@ -75,6 +75,16 @@
   footer, footer * {
     background: transparent !important;
   }
+  /* Menu buttons: white on a dark translucent pill, to stand out from the photo. */
+  main a.rounded-full {
+    color: #fff;
+    background: rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+  }
+  footer > div {
+    border: 0;
+    box-shadow: none;
+  }
   /* The photo is dark, so use light text on the homepage in both color modes. */
   main, footer {
     --fg-strong: #f3f4f6;
@@ -82,9 +92,10 @@
     --fg-2: #e5e7eb;
     --fg-muted: #cbd5e1;
     --fg-faint: #94a3b8;
+    --line-soft: #1f2937; /* photo outline: dark in both modes */
     --accent: #93c5fd;
     --accent-strong: #bfdbfe;
-    --accent-soft: rgba(59, 130, 246, 0.18);
+    --accent-soft: rgba(255, 255, 255, 0.25);
     color: var(--fg);
   }
 </style>

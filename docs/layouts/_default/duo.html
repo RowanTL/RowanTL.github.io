@@ -1,0 +1,18 @@
+{{ define "main" }}
+  <style>
+    /* Two columns side by side, stacked on narrow screens. */
+    .duo { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); align-items: start; }
+    .duo .duo-item { margin: 0; }
+    .duo .duo-item img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 0.5rem; margin: 0 0 1rem; }
+    /* A landscape image spans both columns and keeps its 16:9 shape. */
+    .duo .duo-wide { grid-column: 1 / -1; }
+    .duo .duo-wide img { aspect-ratio: 16 / 9; }
+    .duo figcaption { max-width: none; margin: 0; font-size: 1em; color: var(--fg); text-align: left; }
+  </style>
+  <article class="max-w-4xl mx-auto bg-surface rounded-lg shadow-md overflow-hidden">
+    <div class="p-6 sm:p-10 prose prose-sm sm:prose lg:prose-lg max-w-none">
+      <h1>{{ .Title }}</h1>
+      {{ .Content }}
+    </div>
+  </article>
+{{ end }}

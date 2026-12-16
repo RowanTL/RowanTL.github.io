@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Lindenwood | Rowan&#39;s Website</title>
+    <link>http://localhost:1313/categories/lindenwood/</link>
+    <description>Recent content on Rowan&#39;s Website</description>
+    <generator>Hugo 0.170.1 -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 17 Jan 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/lindenwood/index.xml" rel="self" type="application/rss+xml" /><item>
+      <title>Lindenwood Android Network Connection</title>
+      <link>http://localhost:1313/posts/lindenwood-android-connection/</link>
+      <pubDate>Sat, 17 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/lindenwood-android-connection/</guid>
+      <description>Turns out I am going back to lindenwood for Math! On and off played around with trying to connect to Lindenwood&amp;#39;s wifi on android. Got it …</description>
+      <content:encoded>&lt;p&gt;Turns out I am going back to lindenwood for Math! On and off played around&#xA;with trying to connect to Lindenwood&amp;rsquo;s wifi on android. Got it after a few days.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/assets/pictures/lindenwood-android-connection.jpg&#34; alt=&#34;Android Wifi Configuration&#34; loading=&#34;eager&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Note: you should probably type your password in!&lt;/p&gt;&#xA;&lt;p&gt;Hope this helps someone at lindenwood.&lt;/p&gt;&#xA;</content:encoded>
+    </item><item>
+      <title>Lindenwood Linux Network Connection</title>
+      <link>http://localhost:1313/posts/lindenwood-linux-connection/</link>
+      <pubDate>Sun, 15 Jun 2025 14:53:00 -0500</pubDate>
+      <guid>http://localhost:1313/posts/lindenwood-linux-connection/</guid>
+      <description>For a time, I thought I was going back to school for a Finance BS. That fell through. I needed to connect to Lindenwood&amp;#39;s network, but there …</description>
+      <content:encoded>&lt;p&gt;For a time, I thought I was going back to school for a Finance BS. That fell through.&lt;/p&gt;&#xA;&lt;p&gt;I needed to connect to Lindenwood&amp;rsquo;s network, but there were no instructions&#xA;for Linux online. I ended up talking to an IT employee in person who called&#xA;the networking guy. I got the instructions then. The screenshots below show&#xA;how to connect.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/assets/pictures/lindenwood-networkmanager-screenshot.png&#34; alt=&#34;Network Manager Configuration&#34; loading=&#34;eager&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;</content:encoded>
+    </item>
+  </channel>
+</rss>
