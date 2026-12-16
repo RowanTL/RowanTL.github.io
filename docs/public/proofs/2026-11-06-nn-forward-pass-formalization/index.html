@@ -31,7 +31,7 @@
   (function() {
     try {
       var t = localStorage.getItem('theme');
-      var dark = t ? (t === 'dark') : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      var dark = t !== 'light';  
       if (dark) document.documentElement.classList.add('dark');
     } catch (_) {}
   })();
@@ -67,7 +67,7 @@
     
     
       
-        <link rel="stylesheet" href="/css/main.css?v=1797455457">
+        <link rel="stylesheet" href="/css/main.css?v=1797459896">
       
     
   
@@ -113,7 +113,7 @@
     </li>
     <li class="text-fg-muted hover:text-fg-strong text-base sm:text-lg">
       <a
-        class="px-2 py-1 sm:px-3 sm:py-2 rounded hover:bg-hover transition-colors">About</a>
+        class="px-2 py-1 sm:px-3 sm:py-2 rounded hover:bg-hover transition-colors" href="/about/">About</a>
     </li>
     <li class="text-fg-muted hover:text-fg-strong text-base sm:text-lg">
       <a

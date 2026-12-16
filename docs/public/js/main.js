@@ -1,5 +1,5 @@
 (() => {
-  // ns-hugo-imp:/home/rowan/syncthing/Sync/Documents/programming/website_stuff/jekyll/RowanTL.github.io/docs/themes/void/assets/js/modules/theme.js
+  // ns-hugo-imp:/home/rowan/syncthing/Sync/Documents/programming/website_stuff/jekyll/RowanTL.github.io/docs/assets/js/modules/theme.js
   var STORAGE_KEY = "theme";
   function readStored() {
     try {
@@ -14,13 +14,10 @@
     } catch (_) {
     }
   }
-  function systemPrefersDark() {
-    return !!(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
-  }
   function currentPref() {
     const v = readStored();
     if (v === "dark" || v === "light") return v;
-    return systemPrefersDark() ? "dark" : "light";
+    return "dark";
   }
   function initTheme() {
     const root = document.documentElement;

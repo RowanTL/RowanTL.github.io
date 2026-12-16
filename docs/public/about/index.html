@@ -31,7 +31,7 @@
   (function() {
     try {
       var t = localStorage.getItem('theme');
-      var dark = t ? (t === 'dark') : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      var dark = t !== 'light';  
       if (dark) document.documentElement.classList.add('dark');
     } catch (_) {}
   })();
@@ -66,7 +66,7 @@
     
     
       
-        <link rel="stylesheet" href="/css/main.css?v=1797458421">
+        <link rel="stylesheet" href="/css/main.css?v=1797459896">
       
     
   
